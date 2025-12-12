@@ -15,7 +15,7 @@ print(myvar)
 
 # 1) Append (nayi value add karna)
 myvar = pd.concat([myvar, pd.Series(["zain"])])
-print("\nAfter Append 'zain':")
+print("\nAfter Append 'zain':.")
 print(myvar)
 
 # 2) Remove by index (drop)
