@@ -1,0 +1,15 @@
+name=input("Enter your name:")
+age=int(input("Enter your age:"))
+Department=input("Enter your department name/current semester..:")
+fees=float(input("Enter your current semester fees is :"))
+print("fees submitted date is due and also pay a fine 5000 and not a pay fine so fine is a double.")
+print("your fine are decrease.")
+fine=int(input("Enter your fine you can pay easily:"))
+print(fine)
+print("your total fees is :",fine+fees)
+print("ok")
+print("you can pay a fine easily.ok,")
+ok=input("you total fees is",fine+f,"can pay eaily and last date pay fees is 5sep")
+print("dear",name,"please pay a fees in date.")
+
+

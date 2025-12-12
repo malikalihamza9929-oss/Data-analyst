@@ -1,0 +1,8 @@
+name=input("my name is :")
+department=input("my class is:")
+application=input("enter your reason releated application:")
+print("your problem are solve dont'warry:",name)
+print("i can understand this situation",application)
+review=input("your idea releated application:")
+print("hoo i can see:",review)
+print("ok fine" )

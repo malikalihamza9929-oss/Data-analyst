@@ -1,0 +1,11 @@
+a=int(input("enter first number="))
+b=int(input("enter second number="))
+sum=a+b
+print("your result is=",sum)
+print(a>b)
+print(a<b)
+print(a==b)
+print(a!=b)
+print(a!=b and a>b )
+print(a==b or a>b)
+print(not a==b)
