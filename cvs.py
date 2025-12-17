@@ -1,0 +1,11 @@
+import pandas as pd
+df=pd.read_csv("tasks.csv")
+print(df)
+print("first five rows:")
+print(df.head())
+print("last five rows:")
+print(df.tail())
+print("dataset information:")
+print(df.info())
+print("missing values:")
+print(df.isnull().sum())

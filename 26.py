@@ -30,17 +30,8 @@ data = {
     ]
 }
 
-# Convert to DataFrame
 df = pd.DataFrame(data)
-
-# User Input
 name_input = input("Enter your name: ")
-
-# Search student
-student = df[df["name"].str.lower() == name_input.lower()]  # case insensitive
-
-# #if not student.empty:
-# print("\nStudent Found:")
+student = df[df["name"].str.lower() == name_input.lower()]
 print(student[["name","class","marks"]])
-# #else:
-#   #  print("Name not found.")
+
